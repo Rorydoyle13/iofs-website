@@ -18,7 +18,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
 .iofs-nav-mobile span { display: block; width: 24px; height: 2px; background: white; margin: 5px 0; }
 .iofs-mobile-menu { display: none; background: #1c3060; padding: 20px 40px; flex-direction: column; gap: 8px; }
 .iofs-mobile-menu a { color: rgba(190,225,255,0.85); text-decoration: none; font-family: 'Trebuchet MS', sans-serif; font-size: 14px; font-weight: 600; padding: 10px 0; border-bottom: 1px solid rgba(80,160,240,0.1); }
-@media (max-width: 900px) { .iofs-nav-links { display: none; } .iofs-nav-mobile { display: flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; } .iofs-mobile-menu.open { display: flex; } .iofs-nav-inner { padding: 0 16px; } }
+@media (max-width: 1060px) { .iofs-nav-links { display: none; } .iofs-nav-mobile { display: flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; } .iofs-mobile-menu.open { display: flex; } .iofs-nav-inner { padding: 0 16px; } }
 </style>
 <nav class="iofs-nav">
   <div class="iofs-nav-inner">
@@ -31,6 +31,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
     <a href="/insights">Insights</a>
     <a href="/research">Research</a>
     <a href="https://1983.forensicscienceinstitute.com/membership">Just Science Community</a>
+    <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
     <a href="/contact" class="iofs-nav-cta">Contact Us</a>
   </div>
   <button class="iofs-nav-mobile" onclick="document.querySelector('.iofs-mobile-menu').classList.toggle('open')"><span></span><span></span><span></span></button>
@@ -44,6 +45,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   <a href="/insights">Insights</a>
   <a href="/research">Research</a>
   <a href="https://1983.forensicscienceinstitute.com/membership">Just Science Community</a>
+  <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
   <a href="/contact">Contact Us</a>
 </div>
 <script>document.querySelectorAll('.iofs-mobile-menu a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.iofs-mobile-menu').classList.remove('open');});});</script>
@@ -113,6 +115,12 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
 .iofs-quote cite { font-family: 'Trebuchet MS', sans-serif; font-size: 13px; color: #90c8f8; letter-spacing: 1px; }
 
 /* WHO WE SERVE */
+.iofs-guide { display: flex; align-items: center; justify-content: space-between; gap: 30px; margin: 0 max(40px, calc((100vw - 1200px) / 2)) 70px; padding: 30px 36px; background: #f8faff; border: 1px solid #e0e8f8; border-left: 4px solid #c8a84b; border-radius: 8px; box-sizing: border-box; }
+.iofs-guide-label { font-family: 'Trebuchet MS', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #8a6d1c; }
+.iofs-guide h2 { font-family: 'Trebuchet MS', sans-serif; font-size: 24px; font-weight: 700; color: #1a1a2e; margin: 6px 0 8px; line-height: 1.3; }
+.iofs-guide p { font-size: 15px; color: #555; margin: 0; line-height: 1.6; }
+.iofs-guide .iofs-btn-navy { white-space: nowrap; flex: none; }
+@media (max-width: 900px) { .iofs-guide { flex-direction: column; align-items: flex-start; margin: 0 20px 30px; padding: 24px 20px; } .iofs-guide h2 { font-size: 20px; } }
 .iofs-serve { padding: 80px max(40px, calc((100vw - 1200px) / 2)); width: 100%; box-sizing: border-box; }
 .iofs-serve h2 { font-family: 'Trebuchet MS', sans-serif; font-size: 32px; font-weight: 700; color: #1a1a2e; margin-bottom: 10px; }
 .iofs-serve p { font-size: 17px; color: #555; margin-bottom: 35px; line-height: 1.7; }
@@ -353,6 +361,16 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
       <p style="margin:0 0 16px; font-size:15px;"><strong>Now $50 a month</strong>, reduced from $129.</p>
       <a href="https://1983.forensicscienceinstitute.com/membership" class="iofs-btn-white-sm">Join Now — $50/month</a>
     </div>
+  </div>
+
+  <!-- FREE GUIDE -->
+  <div class="iofs-guide">
+    <div>
+      <div class="iofs-guide-label">Free Guide &middot; Question the Science</div>
+      <h2>The 20 questions to ask about your custody evaluation. How many can you answer?</h2>
+      <p>A free PDF with Yes, No and Not sure boxes for each question. Subscribe to our free monthly newsletter to download it.</p>
+    </div>
+    <a href="https://1983.forensicscienceinstitute.com/guide?c=main-home" class="iofs-btn-navy">Get the Free Guide</a>
   </div>
 
   <!-- DR LEE QUOTE -->
