@@ -1,3 +1,17 @@
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Just Science Community | Institute of Forensic Science</title>
+<meta name="description" content="Membership that opens the door to forensic science education, research and discussions with Dr. Bandy Lee, M.D. for every family.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Institute of Forensic Science">
+<meta property="og:title" content="The Just Science Community | Institute of Forensic Science">
+<meta property="og:description" content="Membership that opens the door to forensic science education, research and discussions with Dr. Bandy Lee, M.D. for every family.">
+<meta property="og:url" content="https://www.forensicscienceinstitute.com/community">
+<meta property="og:image" content="https://www.forensicscienceinstitute.com/assets/images/iofs-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/assets/css/site.css">
 <style>
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: #ffffff; }
@@ -21,7 +35,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
 </style>
 <nav class="iofs-nav">
   <div class="iofs-nav-inner">
-  <a class="iofs-nav-brand" href="/"><img class="iofs-nav-logo" src="https://forensicscienceinstitute.com/wp-content/uploads/2025/11/IOFS-Logo.png" alt="IOFS" onerror="this.style.display='none'"></a>
+  <a class="iofs-nav-brand" href="/" aria-label="Institute of Forensic Science home"><img class="iofs-nav-logo" src="/assets/images/iofs-lockup-white.png" width="154" height="45" alt="The Institute of Forensic Science"></a>
   <div class="iofs-nav-links">
     <a href="/">Home</a>
     <a href="/about">About</a>
@@ -30,13 +44,14 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
     <a href="/insights">Insights</a>
     <a href="/research">Research</a>
     <a href="https://1983.forensicscienceinstitute.com/membership">Just Science Community</a>
+    <a href="https://1983.forensicscienceinstitute.com/watch?c=main-nav">§1983 Blueprint</a>
     <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
     <a href="/contact" class="iofs-nav-cta">Contact Us</a>
   </div>
-  <button class="iofs-nav-mobile" onclick="document.querySelector('.iofs-mobile-menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <button class="iofs-nav-mobile" type="button" aria-label="Menu" aria-expanded="false" aria-controls="iofs-mobile-menu" onclick="this.setAttribute('aria-expanded', document.querySelector('.iofs-mobile-menu').classList.toggle('open'))"><span></span><span></span><span></span></button>
   </div>
 </nav>
-<div class="iofs-mobile-menu">
+<div class="iofs-mobile-menu" id="iofs-mobile-menu">
   <a href="/">Home</a>
   <a href="/about">About</a>
   <a href="/services">Services</a>
@@ -44,10 +59,11 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   <a href="/insights">Insights</a>
   <a href="/research">Research</a>
   <a href="https://1983.forensicscienceinstitute.com/membership">Just Science Community</a>
-  <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
+  <a href="https://1983.forensicscienceinstitute.com/watch?c=main-nav">§1983 Blueprint</a>
+    <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
   <a href="/contact">Contact Us</a>
 </div>
-<script>document.querySelectorAll('.iofs-mobile-menu a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.iofs-mobile-menu').classList.remove('open');});});</script>
+<script>document.querySelectorAll('.iofs-mobile-menu a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.iofs-mobile-menu').classList.remove('open');document.querySelector('.iofs-nav-mobile').setAttribute('aria-expanded','false');});});</script>
 <style>
 .iofs-wrap { font-family: 'Georgia', serif; color: #1a1a2e; width: 100%; }
 .iofs-hero { background: linear-gradient(160deg, #1c3060 0%, #1e3d78 60%, #1a3468 100%); padding: 80px max(40px, calc((100vw - 1200px) / 2)); text-align: center; width: 100%; box-sizing: border-box; }
@@ -225,7 +241,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   </div>
 
   <!-- WHAT'S NEW -->
-  <div style="margin-bottom: 60px; background:#f5f7fc; border:1px solid #dbe3f3; border-top:6px solid #c8a84b; border-radius:10px; padding:35px 30px;">
+  <div class="iofs-band" style="margin-top: 60px; margin-bottom: 60px; background:#f5f7fc; border:1px solid #dbe3f3; border-top:6px solid #c8a84b; border-radius:10px; padding:35px 30px;">
     <div class="iofs-section-title">What's new in the membership</div>
     <p class="iofs-section-sub" style="margin-bottom:25px;">One membership, one price: <strong>$50 a month, reduced from $129</strong>. Everything members had before is still included, and two things are new.</p>
     <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:22px; font-family:'Trebuchet MS', sans-serif;">
@@ -236,7 +252,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   </div>
 
   <!-- WHAT IS IT -->
-  <div style="margin-bottom: 60px;">
+  <div class="iofs-pad">
     <div class="iofs-section-title">What is The Just Science Community?</div>
     <p class="iofs-section-sub">The Just Science Community is the Institute of Forensic Science's ongoing resource platform — created specifically to eliminate the financial barriers that too many parents face when they cannot afford litigation or simply do not have access to the critical information they need to advocate for and protect their children.<br><br>Our mission is clear: ensuring every family is empowered with the critical insights and scientific excellence desperately needed in family courts across the country and beyond. Through The Just Science Community, you gain access to the forensic science expertise of IOFS, led by Dr. Bandy Lee, M.D., and to IOFS's groundbreaking research.</p>
   </div>
@@ -274,7 +290,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   <!-- DR LEE -->
   <div class="iofs-dr-section">
     <div>
-      <img src="https://forensicscienceinstitute.com/wp-content/uploads/2025/06/Bandy_X_Lee.webp" alt="Dr. Bandy X. Lee, MD" />
+      <img src="/assets/images/DrLee_Profile_800x800.png" alt="Dr. Bandy X. Lee, MD" />
     </div>
     <div>
       <div class="badge">Your Host</div>
@@ -324,10 +340,6 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
       <div class="iofs-included-item">
         <span class="check">✦</span>
         <p>Groundbreaking research & empirical data</p>
-      </div>
-      <div class="iofs-included-item">
-        <span class="check">✦</span>
-        <p>New: enter your case and track your progress</p>
       </div>
     </div>
     <a href="https://1983.forensicscienceinstitute.com/membership" class="iofs-join-btn">Join The Just Science Community</a>

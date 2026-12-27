@@ -1,3 +1,17 @@
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | Institute of Forensic Science</title>
+<meta name="description" content="Reach the Institute of Forensic Science about forensic services or the Just Science Community.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Institute of Forensic Science">
+<meta property="og:title" content="Contact Us | Institute of Forensic Science">
+<meta property="og:description" content="Reach the Institute of Forensic Science about forensic services or the Just Science Community.">
+<meta property="og:url" content="https://www.forensicscienceinstitute.com/contact">
+<meta property="og:image" content="https://www.forensicscienceinstitute.com/assets/images/iofs-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/assets/css/site.css">
 <style>
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: #ffffff; }
@@ -21,7 +35,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
 </style>
 <nav class="iofs-nav">
   <div class="iofs-nav-inner">
-  <a class="iofs-nav-brand" href="/"><img class="iofs-nav-logo" src="https://forensicscienceinstitute.com/wp-content/uploads/2025/11/IOFS-Logo.png" alt="IOFS" onerror="this.style.display='none'"></a>
+  <a class="iofs-nav-brand" href="/" aria-label="Institute of Forensic Science home"><img class="iofs-nav-logo" src="/assets/images/iofs-lockup-white.png" width="154" height="45" alt="The Institute of Forensic Science"></a>
   <div class="iofs-nav-links">
     <a href="/">Home</a>
     <a href="/about">About</a>
@@ -30,13 +44,14 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
     <a href="/insights">Insights</a>
     <a href="/research">Research</a>
     <a href="https://1983.forensicscienceinstitute.com/membership">Just Science Community</a>
+    <a href="https://1983.forensicscienceinstitute.com/watch?c=main-nav">§1983 Blueprint</a>
     <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
     <a href="/contact" class="iofs-nav-cta">Contact Us</a>
   </div>
-  <button class="iofs-nav-mobile" onclick="document.querySelector('.iofs-mobile-menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <button class="iofs-nav-mobile" type="button" aria-label="Menu" aria-expanded="false" aria-controls="iofs-mobile-menu" onclick="this.setAttribute('aria-expanded', document.querySelector('.iofs-mobile-menu').classList.toggle('open'))"><span></span><span></span><span></span></button>
   </div>
 </nav>
-<div class="iofs-mobile-menu">
+<div class="iofs-mobile-menu" id="iofs-mobile-menu">
   <a href="/">Home</a>
   <a href="/about">About</a>
   <a href="/services">Services</a>
@@ -44,10 +59,11 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   <a href="/insights">Insights</a>
   <a href="/research">Research</a>
   <a href="https://1983.forensicscienceinstitute.com/membership">Just Science Community</a>
-  <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
+  <a href="https://1983.forensicscienceinstitute.com/watch?c=main-nav">§1983 Blueprint</a>
+    <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
   <a href="/contact">Contact Us</a>
 </div>
-<script>document.querySelectorAll('.iofs-mobile-menu a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.iofs-mobile-menu').classList.remove('open');});});</script>
+<script>document.querySelectorAll('.iofs-mobile-menu a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.iofs-mobile-menu').classList.remove('open');document.querySelector('.iofs-nav-mobile').setAttribute('aria-expanded','false');});});</script>
 <style>
 .iofs-wrap { font-family: 'Georgia', serif; color: #1a1a2e; width: 100%; }
 .iofs-hero { background: linear-gradient(160deg, #1c3060 0%, #1e3d78 60%, #1a3468 100%); padding: 80px max(40px, calc((100vw - 1200px) / 2)); text-align: center; width: 100%; box-sizing: border-box; }
@@ -207,8 +223,10 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   </div>
 
   <!-- TWO PATHWAYS -->
-  <div style="font-family: 'Trebuchet MS', sans-serif; font-size: 32px; font-weight: 700; color: #1a1a2e; margin-bottom: 10px;">How Can We Help You?</div>
-  <p style="font-size: 17px; color: #555; margin-bottom: 40px; line-height: 1.7;">IOFS offers two powerful pathways to access world-class forensic expertise. Choose the option that best fits your needs.</p>
+  <div class="iofs-pad">
+    <div style="font-family: 'Trebuchet MS', sans-serif; font-size: 32px; font-weight: 700; color: #1a1a2e; margin-bottom: 10px;">How Can We Help You?</div>
+    <p style="font-size: 17px; color: #555; margin-bottom: 40px; line-height: 1.7;">IOFS offers two powerful pathways to access world-class forensic expertise. Choose the option that best fits your needs.</p>
+  </div>
 
   <div class="iofs-pathways">
 
@@ -224,7 +242,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
         <li>Expert witness testimony</li>
         <li>Available in all 50 states & globally</li>
       </ul>
-      <a href="/intake" class="iofs-btn-navy">Request a Free Consultation</a>
+      <a href="/intake" class="iofs-btn-navy">Request a Consultation</a>
       <p style="font-size: 13px; color: #888; margin-top: 12px; font-style: italic;">advocate@forensicscienceinstitute.com</p>
     </div>
 
