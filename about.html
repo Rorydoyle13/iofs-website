@@ -1,4 +1,17 @@
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Us | Institute of Forensic Science</title>
+<meta name="description" content="Meet the Institute of Forensic Science: Dr. Bandy X. Lee, M.D. and Rory J. Doyle, our mission, and our national research on custody evaluations.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Institute of Forensic Science">
+<meta property="og:title" content="About Us | Institute of Forensic Science">
+<meta property="og:description" content="Meet the Institute of Forensic Science: Dr. Bandy X. Lee, M.D. and Rory J. Doyle, our mission, and our national research on custody evaluations.">
+<meta property="og:url" content="https://www.forensicscienceinstitute.com/about">
+<meta property="og:image" content="https://www.forensicscienceinstitute.com/assets/images/iofs-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/assets/css/site.css">
 <style>
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: #ffffff; }
@@ -22,7 +35,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
 </style>
 <nav class="iofs-nav">
   <div class="iofs-nav-inner">
-  <a class="iofs-nav-brand" href="/"><img class="iofs-nav-logo" src="https://forensicscienceinstitute.com/wp-content/uploads/2025/11/IOFS-Logo.png" alt="IOFS" onerror="this.style.display='none'"></a>
+  <a class="iofs-nav-brand" href="/" aria-label="Institute of Forensic Science home"><img class="iofs-nav-logo" src="/assets/images/iofs-lockup-white.png" width="154" height="45" alt="The Institute of Forensic Science"></a>
   <div class="iofs-nav-links">
     <a href="/">Home</a>
     <a href="/about">About</a>
@@ -31,13 +44,14 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
     <a href="/insights">Insights</a>
     <a href="/research">Research</a>
     <a href="https://1983.forensicscienceinstitute.com/membership">Just Science Community</a>
+    <a href="https://1983.forensicscienceinstitute.com/watch?c=main-nav">§1983 Blueprint</a>
     <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
     <a href="/contact" class="iofs-nav-cta">Contact Us</a>
   </div>
-  <button class="iofs-nav-mobile" onclick="document.querySelector('.iofs-mobile-menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <button class="iofs-nav-mobile" type="button" aria-label="Menu" aria-expanded="false" aria-controls="iofs-mobile-menu" onclick="this.setAttribute('aria-expanded', document.querySelector('.iofs-mobile-menu').classList.toggle('open'))"><span></span><span></span><span></span></button>
   </div>
 </nav>
-<div class="iofs-mobile-menu">
+<div class="iofs-mobile-menu" id="iofs-mobile-menu">
   <a href="/">Home</a>
   <a href="/about">About</a>
   <a href="/services">Services</a>
@@ -45,10 +59,11 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   <a href="/insights">Insights</a>
   <a href="/research">Research</a>
   <a href="https://1983.forensicscienceinstitute.com/membership">Just Science Community</a>
-  <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
+  <a href="https://1983.forensicscienceinstitute.com/watch?c=main-nav">§1983 Blueprint</a>
+    <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
   <a href="/contact">Contact Us</a>
 </div>
-<script>document.querySelectorAll('.iofs-mobile-menu a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.iofs-mobile-menu').classList.remove('open');});});</script>
+<script>document.querySelectorAll('.iofs-mobile-menu a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.iofs-mobile-menu').classList.remove('open');document.querySelector('.iofs-nav-mobile').setAttribute('aria-expanded','false');});});</script>
 <!-- IOFS ABOUT PAGE - WordPress Ready Content -->
 <!-- Copy everything between the page content tags into WordPress page editor (Text/HTML mode) -->
 
@@ -280,7 +295,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
       <h2>Dr. Bandy X. Lee, M.D.</h2>
       <h3>Forensic & Social Psychiatrist | Public Health Advocate</h3>
       <p>Dr. Bandy X. Lee is a world-renowned forensic and social psychiatrist and one of the most internationally recognized experts on violence and mental health in the United States. With more than 30 years of academic and clinical experience, Dr. Lee has dedicated her career to ensuring that objective medical standards and empirical evidence — not bias, not financial incentive — determine the futures of children and families.</p>
-      <p>As an expert witness in more than 250 court cases — spanning family, civil, and criminal matters — across more than 30 states, Dr. Lee has witnessed firsthand the devastating consequences of unscientific forensic evaluations on families and children. She has described family court failures as one of the least recognized public health emergencies in the United States — a crisis that demands urgent national action, rigorous standards, and accountability.</p>
+      <p>As an expert witness in more than 400 court cases — spanning family, civil, and criminal matters — across more than 30 states, Dr. Lee has witnessed firsthand the devastating consequences of unscientific forensic evaluations on families and children. She has described family court failures as one of the least recognized public health emergencies in the United States — a crisis that demands urgent national action, rigorous standards, and accountability.</p>
       <p>Dr. Lee is the President of the <strong>World Mental Health Coalition</strong> and co-founder of <strong>Preventing Violence Now</strong> — organizations dedicated to advancing public mental health and preventing societal violence through research, education, and policy reform. She was the organizer of the landmark <strong>National Family Court Conference</strong> at the Washington Press Room, Washington D.C. — bringing together state legislators, legal experts, medical professionals, and families from across the country to advance a national dialogue on scientific rigor and evidence-based standards in family court.</p>
       <div class="iofs-credentials">
         <h4>Academic Credentials</h4>
@@ -321,7 +336,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   <!-- JUST SCIENCE COMMUNITY -->
   <div class="iofs-community">
     <div style="text-align:center; margin-bottom: 40px;">
-      <div style="font-family: Trebuchet MS, sans-serif; font-size: 12px; letter-spacing: 4px; text-transform: uppercase; color: rgba(170,210,250,0.8); margin-bottom: 15px;">Now Launching</div>
+      <div style="font-family: Trebuchet MS, sans-serif; font-size: 12px; letter-spacing: 4px; text-transform: uppercase; color: rgba(170,210,250,0.8); margin-bottom: 15px;">Membership</div>
       <h2>The Just Science Community</h2>
       <p class="sub">A transformational resource created to eliminate the financial barriers that too many families face when navigating family court — opening the door to world-class forensic expertise, groundbreaking data, and actionable insights, regardless of financial circumstance.</p>
     </div>

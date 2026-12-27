@@ -1,0 +1,76 @@
+/* Shared fixes for every page. Loaded after each page's own styles. */
+:root { --gutter: max(40px, calc((100vw - 1200px) / 2)); }
+
+/* MENU: ten items now, so tighten them and switch to the menu button a little earlier */
+.iofs-nav .iofs-nav-links { gap: 2px; }
+.iofs-nav .iofs-nav-links a { padding: 8px 9px; }
+.iofs-nav .iofs-nav-links a.iofs-nav-cta { margin-left: 6px; }
+.iofs-nav-gold { color: #e0c060 !important; }
+.iofs-mobile-menu { position: sticky; top: 70px; z-index: 999; max-height: calc(100vh - 70px); overflow-y: auto; }
+@media (max-width: 1160px) {
+  .iofs-nav .iofs-nav-links { display: none; }
+  .iofs-nav .iofs-nav-mobile { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
+  .iofs-nav .iofs-nav-mobile span { margin: 3px 0; }
+  .iofs-mobile-menu.open { display: flex; }
+}
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #e0c060; outline-offset: 2px; }
+
+/* Headings and text that sat against the screen edge now line up with the sections around them */
+.iofs-wrap > .iofs-section-title, .iofs-wrap > .iofs-section-sub, .iofs-about-wrap > .iofs-section-title,
+.iofs-who > .iofs-section-title, .iofs-who > .iofs-section-sub,
+.iofs-wrap > .iofs-content-block, .iofs-wrap > .iofs-faq, .iofs-wrap > .iofs-faq-section {
+  margin-left: var(--gutter); margin-right: var(--gutter);
+}
+.iofs-wrap > .iofs-section-title, .iofs-who > .iofs-section-title, .iofs-wrap > .iofs-faq { margin-top: 70px; }
+.iofs-wrap > .iofs-mission-strip + .iofs-faq-section { margin-top: 60px; }
+.iofs-about-wrap > .iofs-commitment, .iofs-wrap > .iofs-explainer { margin-top: 70px; padding-left: var(--gutter); padding-right: var(--gutter); }
+.iofs-pad { margin: 70px var(--gutter) 0; }
+.iofs-pad > .iofs-section-sub:last-child { margin-bottom: 0; }
+.iofs-pad + .iofs-content-block { margin-top: 40px; }
+.iofs-pad + .iofs-pathways, .iofs-pad + .iofs-services-grid, .iofs-section-title + .iofs-benefits-grid,
+.iofs-section-title + .iofs-research-grid, .iofs-section-title + .iofs-ref-grid, .iofs-section-sub + .iofs-approach,
+.iofs-section-sub + .iofs-two-col { padding-top: 35px; }
+.iofs-band { margin-left: var(--gutter) !important; margin-right: var(--gutter) !important; }
+
+/* §1983 BLUEPRINT VIDEO (home and services) */
+.iofs-bp { display: grid; grid-template-columns: 1fr 1.25fr; gap: 50px; align-items: center; padding: 0 var(--gutter) 80px; box-sizing: border-box; }
+.iofs-bp.on-services { background: #f8faff; border-top: 1px solid #e0e8f8; padding-top: 70px; padding-bottom: 70px; }
+.iofs-kicker { font-family: 'Trebuchet MS', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #8a6d1c; }
+.iofs-bp h2, .iofs-research-band h2 { font-family: 'Trebuchet MS', sans-serif; font-size: 32px; font-weight: 700; color: #1a1a2e; line-height: 1.25; margin: 8px 0 15px; }
+.iofs-bp p { font-size: 17px; color: #555; line-height: 1.7; margin: 0 0 22px; }
+.iofs-bp video, .iofs-bp-poster img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; background: #0f1f4a; border-radius: 12px; box-shadow: 0 12px 40px rgba(30,61,120,0.25); }
+.iofs-bp .iofs-bp-note { font-size: 13px; color: #666; margin: 12px 0 0; line-height: 1.6; }
+.iofs-bp .iofs-bp-note a { color: #1e3d78; font-weight: 700; }
+.iofs-bp .iofs-btn-navy + .iofs-bp-note { margin-top: 18px; font-size: 15px; }
+
+/* NATIONAL RESEARCH (home) */
+.iofs-research-band { background: #f8faff; border-top: 1px solid #e0e8f8; border-bottom: 1px solid #e0e8f8; padding: 70px var(--gutter); display: grid; grid-template-columns: 1.4fr 1fr; gap: 50px; align-items: center; box-sizing: border-box; }
+.iofs-research-band p { font-size: 17px; color: #555; line-height: 1.7; margin: 0 0 22px; }
+.iofs-research-figs { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.iofs-research-figs > div { background: #ffffff; border: 1px solid #e0e8f8; border-top: 4px solid #c8a84b; border-radius: 10px; padding: 28px 20px; text-align: center; }
+.iofs-research-figs .num { font-family: 'Trebuchet MS', sans-serif; font-size: 48px; font-weight: 700; color: #1e3d78; line-height: 1; }
+.iofs-research-figs .lab { font-family: 'Trebuchet MS', sans-serif; font-size: 14px; color: #555; margin-top: 10px; line-height: 1.5; }
+.iofs-research-band + .iofs-mission { background: #ffffff; }
+
+@media (max-width: 900px) {
+  .iofs-bp, .iofs-research-band { grid-template-columns: 1fr; gap: 28px; }
+}
+@media (max-width: 768px) {
+  :root { --gutter: 20px; }
+  .iofs-nav .iofs-nav-logo { height: 40px; }
+  .iofs-mobile-menu { padding: 10px 20px 20px; gap: 0; }
+  .iofs-wrap > .iofs-section-title, .iofs-who > .iofs-section-title, .iofs-wrap > .iofs-faq,
+  .iofs-about-wrap > .iofs-commitment, .iofs-wrap > .iofs-explainer, .iofs-pad { margin-top: 36px; }
+  .iofs-wrap > .iofs-explainer { grid-template-columns: 1fr; gap: 25px; }
+  .iofs-who, .iofs-about-wrap > .iofs-commitment { padding: 0; }
+  .iofs-about-wrap > .iofs-commitment { padding: 0 20px; }
+  .iofs-wrap > .iofs-section-title { padding-left: 0; padding-right: 0; }
+  .iofs-bp { padding-bottom: 36px; }
+  .iofs-bp.on-services { padding-top: 36px; }
+  .iofs-research-band { padding: 36px 20px; }
+  .iofs-bp h2, .iofs-research-band h2 { font-size: 22px; }
+  .iofs-bp p, .iofs-research-band p { font-size: 15px; }
+  .iofs-stats > :nth-child(3):last-child { grid-column: 1 / -1; }
+  .iofs-research-figs { gap: 12px; }
+  .iofs-research-figs .num { font-size: 36px; }
+}

@@ -1,4 +1,17 @@
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Institute of Forensic Science | The Science that Protects Families</title>
+<meta name="description" content="World-class forensic expertise for families, courts and governments. Expert testimony, peer review and national research on forensic science in family court.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Institute of Forensic Science">
+<meta property="og:title" content="Institute of Forensic Science | The Science that Protects Families">
+<meta property="og:description" content="World-class forensic expertise for families, courts and governments. Expert testimony, peer review and national research on forensic science in family court.">
+<meta property="og:url" content="https://www.forensicscienceinstitute.com/">
+<meta property="og:image" content="https://www.forensicscienceinstitute.com/assets/images/iofs-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/assets/css/site.css">
 <style>
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: #ffffff; }
@@ -22,7 +35,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
 </style>
 <nav class="iofs-nav">
   <div class="iofs-nav-inner">
-  <a class="iofs-nav-brand" href="/"><img class="iofs-nav-logo" src="https://forensicscienceinstitute.com/wp-content/uploads/2025/11/IOFS-Logo.png" alt="IOFS" onerror="this.style.display='none'"></a>
+  <a class="iofs-nav-brand" href="/" aria-label="Institute of Forensic Science home"><img class="iofs-nav-logo" src="/assets/images/iofs-lockup-white.png" width="154" height="45" alt="The Institute of Forensic Science"></a>
   <div class="iofs-nav-links">
     <a href="/">Home</a>
     <a href="/about">About</a>
@@ -31,13 +44,14 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
     <a href="/insights">Insights</a>
     <a href="/research">Research</a>
     <a href="https://1983.forensicscienceinstitute.com/membership">Just Science Community</a>
+    <a href="https://1983.forensicscienceinstitute.com/watch?c=main-nav">§1983 Blueprint</a>
     <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
     <a href="/contact" class="iofs-nav-cta">Contact Us</a>
   </div>
-  <button class="iofs-nav-mobile" onclick="document.querySelector('.iofs-mobile-menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <button class="iofs-nav-mobile" type="button" aria-label="Menu" aria-expanded="false" aria-controls="iofs-mobile-menu" onclick="this.setAttribute('aria-expanded', document.querySelector('.iofs-mobile-menu').classList.toggle('open'))"><span></span><span></span><span></span></button>
   </div>
 </nav>
-<div class="iofs-mobile-menu">
+<div class="iofs-mobile-menu" id="iofs-mobile-menu">
   <a href="/">Home</a>
   <a href="/about">About</a>
   <a href="/services">Services</a>
@@ -45,10 +59,11 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   <a href="/insights">Insights</a>
   <a href="/research">Research</a>
   <a href="https://1983.forensicscienceinstitute.com/membership">Just Science Community</a>
-  <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
+  <a href="https://1983.forensicscienceinstitute.com/watch?c=main-nav">§1983 Blueprint</a>
+    <a href="https://1983.forensicscienceinstitute.com/guide?c=main-nav" style="color:#e0c060;">Free Guide</a>
   <a href="/contact">Contact Us</a>
 </div>
-<script>document.querySelectorAll('.iofs-mobile-menu a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.iofs-mobile-menu').classList.remove('open');});});</script>
+<script>document.querySelectorAll('.iofs-mobile-menu a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.iofs-mobile-menu').classList.remove('open');document.querySelector('.iofs-nav-mobile').setAttribute('aria-expanded','false');});});</script>
 <style>
 .iofs-wrap { font-family: 'Georgia', serif; color: #1a1a2e; width: 100%; }
 
@@ -272,7 +287,8 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
     <p>A mission-driven organization delivering world-class forensic expertise to families, courts, and governments — ensuring every family is empowered with the critical insights and scientific excellence desperately needed in family courts across the country and beyond.</p>
     <div class="iofs-accent"></div>
     <div class="iofs-hero-btns">
-      <a href="/contact/" class="iofs-btn-white">Request a Free Consultation</a>
+      <a href="https://1983.forensicscienceinstitute.com/guide?c=main-hero" class="iofs-btn-white">Get the Free Guide</a>
+      <a href="/contact" class="iofs-btn-outline">Request a Consultation</a>
       <a href="https://1983.forensicscienceinstitute.com/membership" class="iofs-btn-outline">Join The Just Science Community</a>
     </div>
   </div>
@@ -280,19 +296,19 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   <!-- DYNAMIC STATS -->
   <div class="iofs-stats">
     <div class="iofs-stat">
-      <div class="iofs-stat-num"><span class="counter" data-target="50">0</span></div>
+      <div class="iofs-stat-num"><span class="counter" data-target="50">50</span></div>
       <div class="iofs-stat-divider"></div>
-      <div class="iofs-stat-label">States Served</div>
+      <div class="iofs-stat-label">States We Serve</div>
       <div class="iofs-stat-sub">And global markets</div>
     </div>
     <div class="iofs-stat">
-      <div class="iofs-stat-num"><span class="counter" data-target="400">0</span><span class="iofs-stat-suffix">+</span></div>
+      <div class="iofs-stat-num"><span class="counter" data-target="400">400</span><span class="iofs-stat-suffix">+</span></div>
       <div class="iofs-stat-divider"></div>
       <div class="iofs-stat-label">Expert Witness Engagements</div>
       <div class="iofs-stat-sub">Across 30+ states</div>
     </div>
     <div class="iofs-stat">
-      <div class="iofs-stat-num"><span class="counter" data-target="30">0</span><span class="iofs-stat-suffix">+</span></div>
+      <div class="iofs-stat-num"><span class="counter" data-target="30">30</span><span class="iofs-stat-suffix">+</span></div>
       <div class="iofs-stat-divider"></div>
       <div class="iofs-stat-label">Years of Academic Affiliation</div>
       <div class="iofs-stat-sub">At Harvard and Yale</div>
@@ -300,28 +316,48 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   </div>
 
   <!-- COUNTER ANIMATION -->
-  <script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const counters = document.querySelectorAll('.counter');
-    counters.forEach(counter => {
-      const animate = () => {
-        const target = +counter.getAttribute('data-target');
-        const count = +counter.innerText;
-        const inc = target / 150;
-        if (count < target) {
-          counter.innerText = Math.ceil(count + inc);
-          setTimeout(animate, 12);
-        } else {
-          counter.innerText = target;
-        }
-      };
-      const observer = new IntersectionObserver((entries) => {
-        if (entries[0].isIntersecting) { animate(); observer.disconnect(); }
-      });
-      observer.observe(counter);
-    });
-  });
-  </script>
+  <script src="/assets/site.js"></script>
+
+  <!-- §1983 BLUEPRINT VIDEO -->
+  <div class="iofs-bp" id="blueprint">
+    <div>
+      <div class="iofs-kicker">The §1983 Blueprint &middot; 3 minute video</div>
+      <h2>Question the Science</h2>
+      <p>A science-driven research solution, purpose-built for protective parents. See how the Blueprint turns what happened in your case into research reports mapped to your state and your federal circuit.</p>
+      <a href="https://1983.forensicscienceinstitute.com/watch?c=main-home" class="iofs-btn-navy">See the §1983 Blueprint</a>
+    </div>
+    <div>
+      <video controls playsinline preload="none" width="1920" height="1080" poster="/assets/video/iofs-1983-blueprint-poster.jpg" aria-label="The Section 1983 Blueprint, a three minute video from the Institute of Forensic Science">
+        <source src="/assets/video/iofs-1983-blueprint.mp4" type="video/mp4">
+        <a href="https://1983.forensicscienceinstitute.com/watch?c=main-home">Watch the video on the §1983 Blueprint page.</a>
+      </video>
+      <p class="iofs-bp-note">Educational and informational only. IOFS does not provide legal advice, and nothing here creates an attorney-client or clinician-patient relationship.</p>
+    </div>
+  </div>
+
+  <!-- FREE GUIDE -->
+  <div class="iofs-guide">
+    <div>
+      <div class="iofs-guide-label">Free Guide &middot; Question the Science</div>
+      <h2>The 20 questions to ask about your custody evaluation. How many can you answer?</h2>
+      <p>A free PDF with Yes, No and Not sure boxes for each question. Subscribe to our free monthly newsletter to download it.</p>
+    </div>
+    <a href="https://1983.forensicscienceinstitute.com/guide?c=main-home" class="iofs-btn-navy">Get the Free Guide</a>
+  </div>
+
+  <!-- NATIONAL RESEARCH -->
+  <div class="iofs-research-band">
+    <div>
+      <div class="iofs-kicker">National Research</div>
+      <h2>How forensic science is used in family court, and what it means for families</h2>
+      <p>IOFS leads nationwide research on the evaluations, psychological testing and diagnoses used in custody cases: whether the methods were used the way they were designed, and what followed for parents and children.</p>
+      <a href="/insights" class="iofs-btn-navy">Explore Our Research</a>
+    </div>
+    <div class="iofs-research-figs">
+      <div><div class="num"><span class="counter" data-target="900">900</span>+</div><div class="lab">Families in our national research, and counting</div></div>
+      <div><div class="num"><span class="counter" data-target="43">43</span></div><div class="lab">States represented in the research</div></div>
+    </div>
+  </div>
 
   <!-- MISSION -->
   <div class="iofs-mission">
@@ -329,8 +365,10 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
   </div>
 
   <!-- TWO PATHWAYS -->
-  <div style="font-family: 'Trebuchet MS', sans-serif; font-size: 32px; font-weight: 700; color: #1a1a2e; margin-bottom: 10px;">Two Powerful Pathways</div>
-  <p style="font-size: 17px; color: #555; margin-bottom: 35px; line-height: 1.7;">Whether you need direct forensic engagement or ongoing access to world-class expertise — IOFS has a solution for every family.</p>
+  <div class="iofs-pad">
+    <div style="font-family: 'Trebuchet MS', sans-serif; font-size: 32px; font-weight: 700; color: #1a1a2e; margin-bottom: 10px;">Two Powerful Pathways</div>
+    <p style="font-size: 17px; color: #555; margin-bottom: 35px; line-height: 1.7;">Whether you need direct forensic engagement or ongoing access to world-class expertise — IOFS has a solution for every family.</p>
+  </div>
 
   <div class="iofs-pathways">
     <div class="iofs-pathway forensic">
@@ -363,14 +401,22 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
     </div>
   </div>
 
-  <!-- FREE GUIDE -->
-  <div class="iofs-guide">
+  <!-- MEMBER VIDEO: HOW TO ASK A QUESTION -->
+  <div class="iofs-bp on-services" id="ask-a-question">
     <div>
-      <div class="iofs-guide-label">Free Guide &middot; Question the Science</div>
-      <h2>The 20 questions to ask about your custody evaluation. How many can you answer?</h2>
-      <p>A free PDF with Yes, No and Not sure boxes for each question. Subscribe to our free monthly newsletter to download it.</p>
+      <div class="iofs-kicker">Just Science Community &middot; 45 second video</div>
+      <h2>How members ask a question</h2>
+      <p>Members can send two questions a month across 16 forensic science categories. The IOFS team reviews every one, and selected questions are answered in general terms, in the member newsletter or at a live discussion with Dr. Lee. No member is ever identified.</p>
+      <a href="https://1983.forensicscienceinstitute.com/membership?c=main-home-ask" class="iofs-btn-navy">Join The Just Science Community</a>
+      <p class="iofs-bp-note">Already a member? <a href="https://members.forensicscienceinstitute.com">Sign in and ask your question</a>.</p>
     </div>
-    <a href="https://1983.forensicscienceinstitute.com/guide?c=main-home" class="iofs-btn-navy">Get the Free Guide</a>
+    <div>
+      <video controls playsinline preload="none" width="1920" height="1080" poster="/assets/video/iofs-how-to-ask-a-question-poster.jpg" aria-label="How to ask a question, a 45 second video for members of the Just Science Community">
+        <source src="/assets/video/iofs-how-to-ask-a-question.mp4" type="video/mp4">
+        <a href="/assets/video/iofs-how-to-ask-a-question.mp4">Watch how members ask a question.</a>
+      </video>
+      <p class="iofs-bp-note">Membership is educational. It is not legal advice or a review of your individual case, and individual answers are not guaranteed.</p>
+    </div>
   </div>
 
   <!-- DR LEE QUOTE -->
@@ -441,7 +487,7 @@ html, body { margin: 0; padding: 0; width: 100%; min-height: 100vh; background: 
     <h2>Ready to Get Started?</h2>
     <p>Whether you need direct forensic expertise from Dr. Bandy Lee, M.D. or access to The Just Science Community — we are here for you. No family should face family court complexity alone.</p>
     <div class="iofs-cta-btns">
-      <a href="/contact/" class="iofs-cta-btn-navy">Request a Free Consultation</a>
+      <a href="/contact/" class="iofs-cta-btn-navy">Request a Consultation</a>
       <a href="https://1983.forensicscienceinstitute.com/membership" class="iofs-cta-btn-outline">Join The Just Science Community</a>
     </div>
   </div>
