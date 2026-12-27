@@ -40,6 +40,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .iofs-bp p { font-size: 17px; color: #555; line-height: 1.7; margin: 0 0 22px; }
 .iofs-bp video, .iofs-bp-poster img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; background: #0f1f4a; border-radius: 12px; box-shadow: 0 12px 40px rgba(30,61,120,0.25); }
 .iofs-bp .iofs-bp-note { font-size: 13px; color: #666; margin: 12px 0 0; line-height: 1.6; }
+.iofs-bp .iofs-bp-note a { color: #1e3d78; font-weight: 700; }
+.iofs-bp .iofs-btn-navy + .iofs-bp-note { margin-top: 18px; font-size: 15px; }
 
 /* NATIONAL RESEARCH (home) */
 .iofs-research-band { background: #f8faff; border-top: 1px solid #e0e8f8; border-bottom: 1px solid #e0e8f8; padding: 70px var(--gutter); display: grid; grid-template-columns: 1.4fr 1fr; gap: 50px; align-items: center; box-sizing: border-box; }
@@ -68,6 +70,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   .iofs-research-band { padding: 36px 20px; }
   .iofs-bp h2, .iofs-research-band h2 { font-size: 22px; }
   .iofs-bp p, .iofs-research-band p { font-size: 15px; }
+  .iofs-stats > :nth-child(3):last-child { grid-column: 1 / -1; }
   .iofs-research-figs { gap: 12px; }
   .iofs-research-figs .num { font-size: 36px; }
 }
